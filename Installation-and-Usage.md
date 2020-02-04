@@ -1,4 +1,4 @@
-# Installation and configuration
+## Installation and configuration
 
 sgRNA Predictor does not require any installation besides downloading the script and putting it into your desirable folder. It may be helpful for the user, though, to turn the python script into an executable by executing the following command in a terminal:
 
@@ -11,7 +11,7 @@ Before running sgRNA Predictor, be sure to have all of the following softwares a
 * Python packages: argparse, os, re, sys
 * Biopython (preferably its last version)
 
-### Usage
+## Usage
 
 After executing the script with the --help parameter, the following screen containing the script commands will be shown.
 
