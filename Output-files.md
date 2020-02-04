@@ -10,10 +10,16 @@ A multi-fasta file containing the primers for each predicted sgRNA. The header c
 
 ## off_targets.xlsx
 
-A table containing information about each sgRNA target. The table contains 6 six columns:
+A table containing information about each sgRNA target. The table contains six columns:
+
 sgRNA_name: the number of each sgRNA - the same number as the one present in each header of the two text files.
+
 sgRNA_Seq: the sgRNA nucleotide sequence.
+
 Target_Seq: the nucleotide sequence of one possible match for the sgRNA.
+
 Start: the start of the genome sequence where the sgRNA binds to.
+
 End: the end of the genome sequence where the sgRNA binds to.
+
 Off-target_number: the off-target number. If a sgRNA has only one off-target, it is not a off-target per se, just the gene it was generated from. If the same sgRNA has 2 or more off-targets, though, it may indicate that it might bind to an undesired region in the genome. These sgRNAs should be avoided, unless the researcher has a justifiable reason to use them.
