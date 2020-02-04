@@ -6,4 +6,6 @@ Currently, sgRNA Predictor is designed to work properly when the user provides a
 
 Check the other wiki pages for more information about sgRNA Predictor.
 
+References:
+[1] Rock, Jeremy M., et al. "Programmable transcriptional repression in mycobacteria using an orthogonal CRISPR interference platform." Nature microbiology 2.4 (2017): 1-9.
 
