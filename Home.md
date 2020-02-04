@@ -1,4 +1,4 @@
-# **Quick guide for whoever is in a hurry:**
+# **Quick guide for whoever is in a hurry**
 
 $ python3 sgRNA_predictor.py --fasta <cds_file.fasta> --genome <reference_genome.fasta> --outdir <output_directory>
 
@@ -6,7 +6,7 @@ DO NOT INCLUDE '<' OR '>'.
 
 ------------------------------------------------------------------------------------------------
 
-**## Intro**
+## Intro
 
 Greetings, 
 
