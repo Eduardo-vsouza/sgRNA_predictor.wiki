@@ -8,7 +8,7 @@ $ chmod +x sgRNA_predictor.py
 
 Before running sgRNA Predictor, be sure to have all of the following softwares and Python packages installed.
 * NCBI Blast + (v2.8 or higher). Keep in mind that the script will try to execute the Blastn binary that is in your $PATH.
-* Python packages: argparse, os, re, sys
+* Python packages: argparse
 * Biopython (preferably its last version)
 
 ## Usage
